@@ -2,7 +2,7 @@
 
 A responsive personal portfolio introducing Anjul Shukla, a Java backend developer exploring Generative AI and Retrieval-Augmented Generation.
 
-**Live website:** Deployment pending. The Vercel URL will be added after the first deployment.
+**Live website:** [https://portfolio-website-puce-five-70.vercel.app](https://portfolio-website-puce-five-70.vercel.app)
 
 ## Technologies
 
@@ -55,6 +55,4 @@ The contact form opens the visitor's default email application. It does not subm
 
 ## Deployment
 
-The site is configured for Vercel's free Hobby plan. Vercel should use the Vite framework preset, `npm run build`, and `dist` as the output directory. Once connected to the public GitHub repository, production deployments can run automatically on pushes to the production branch.
-
-The live website link will be recorded here after deployment is authenticated and verified.
+The site is configured for Vercel's free Hobby plan. Vercel uses the Vite framework preset, `npm run build`, and `dist` as the output directory. The Vercel project is connected to the public GitHub repository; pushes to the production branch (`main`) trigger production deployments.
