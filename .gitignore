@@ -1,0 +1,37 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local deployment state
+.vercel/
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs and local files
+logs/
+*.log
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Workspace-injected tooling, not part of the portfolio
+.github/modernize/.runtime/
